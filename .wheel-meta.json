@@ -1,0 +1,22 @@
+{
+  "wheel_id": 990,
+  "structure": "umbrella",
+  "slug": "kitchenrenovationperth-110",
+  "project": "kitchen-renovators-perth-faq-97bf3bf615c8fc750a797ecec05d308204",
+  "parent_t1_ref": "kitchenrenovationperth-157",
+  "node_role": "feeder",
+  "money_target": "kitchenrenovationperth.com.au",
+  "primary_kw": "kitchen renovators perth faq",
+  "intended_url": "http://kitchen-renovators-perth-faq-97bf3bf615c8fc750a797ecec05d308204.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "3ec079c9047eacbc",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/kitchenrenovationperth-157/",
+      "anchor": "kitchen renovators perth",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "exact"
+    }
+  ]
+}
